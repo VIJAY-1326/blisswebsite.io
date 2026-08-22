@@ -18,6 +18,7 @@ html{
     position: sticky;
     top: 0;
     background-color: aliceblue;
+    z-index: 2;
 }
 .navbar .menu{
     display: none;
@@ -672,7 +673,7 @@ ul a:hover{
     }
     .hero-right img {
         width: 100%;
-        margin-top: 20px;
+        margin-top: -350px;
     }
     .page1 {
         flex-wrap: wrap;
@@ -704,6 +705,11 @@ ul a:hover{
     .page2-right p {
         font-size: 16px;
         line-height: 1.7;
+    }
+    .view{
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
     .cards {
         padding: 20px;
@@ -833,16 +839,18 @@ ul a:hover{
 
     .pricing {
         flex-direction: column;
-        padding: 5px;
+        padding: 0px;
+        width: 100%;
     }
 
     .pricing-left,
     .pricing-right {
         width: 100%;
+        padding: 0;
     }
 
     .pricing-left {
-        padding: 5px;
+        padding: 0px;
     }
 
     .pricing-left h1 {
